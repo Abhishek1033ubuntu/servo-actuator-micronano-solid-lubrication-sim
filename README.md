@@ -97,14 +97,25 @@ servo-actuator-micronano-solid-lubrication-sim/
 ```
 ---
 
-## 5. License
-This project is released under the MIT License — see the [LICENSE](Licence.md) file for details.
+## 5. Reference Literature & Global Precedents
+
+These external engineering references provide background context for the physical mechanisms modeled in this *in-silico* study (this repository is an independent computational exploration and is not affiliated with these authors or institutions):
+
+* **Spool Stick-Slip & Dither Compensation:** Vuong Vo (2017), *Hysteresis Reduction in Hydraulic Proportional Valve Control: Tuning Parameters in Dither Compensation Method* — [https://www.semanticscholar.org/paper/HYSTERESIS-REDUCTION-IN-HYDRAULIC-PROPORTIONAL/67f8e527617e7add77d7d29f4fbcd3fcb9cb0ec6](https://www.semanticscholar.org/paper/HYSTERESIS-REDUCTION-IN-HYDRAULIC-PROPORTIONAL/67f8e527617e7add77d7d29f4fbcd3fcb9cb0ec6)
+* **Rod Wiper Dirt Ingress & Particle Migration:** *Dirt Ingress Behavior of Wipers for Hydraulic Cylinders* (TU Dresden / Qucosa) — [https://tud.qucosa.de/api/qucosa%3A29336/attachment/ATT-0/](https://tud.qucosa.de/api/qucosa%3A29336/attachment/ATT-0/)
+* **Seal Selection & Contamination Exclusion:** Beth Figliulo & Michael Cook (2020), *The Right Seal Reduces Contamination in Hydraulic Systems* — [https://www.trelleborg.com/seals/-/media/tss-media-repository/tss_website/services-and-tools/technical-library/technical-articles/pdfs/the-right-seal-reduces-contamination-in-hydraulic-systems.pdf?rev=7dfd31cf621546238a739eddd1c7b611](https://www.trelleborg.com/seals/-/media/tss-media-repository/tss_website/services-and-tools/technical-library/technical-articles/pdfs/the-right-seal-reduces-contamination-in-hydraulic-systems.pdf?rev=7dfd31cf621546238a739eddd1c7b611)
+* **Nano-$h$-BN Dispersion & Tribology:** *Study of Nano h-BN Impact on Lubricating Properties of Selected Oil* (PMC8953908, 2022) — [https://pmc.ncbi.nlm.nih.gov/articles/PMC8953908/](https://pmc.ncbi.nlm.nih.gov/articles/PMC8953908/)
 
 ---
 
-## ⚡ Support
+## 6.⚡ Support
 
 | Platform | Link |
 | :--- | :--- |
 | **PayPal** | [![PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu) |
 | **GitHub Sponsors** | [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa.svg?logo=github)](https://github.com/sponsors/Abhishek1033ubuntu) |
+
+---
+
+## 7. License
+This project is released under the MIT License — see the [LICENSE](Licence.md) file for details.
