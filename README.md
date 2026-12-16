@@ -4,7 +4,8 @@
 [![Domain: Computational Tribology & Systems Engineering](https://img.shields.io/badge/Domain-Tribology%20%26%20Systems%20Engineering-blue.svg)](https://orcid.org/0009-0004-6913-096X)
 [![Status: In-Silico Proof of Concept](https://img.shields.io/badge/Status-In--Silico%20POC-success.svg)](https://github.com/Abhishek1033ubuntu)
 [![Collaboration: Google Gemini](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-8E75B2.svg)](https://gemini.google.com/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39.svg)](https://orcid.org/0009-0004-6913-096X)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39.svg)](https://orcid.org/0009-0004-6913-096X)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25301791-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25301791)  
 
 > **Scope & Verification Note:** This study is an **in-silico proof-of-concept and methodological exploration** conducted without physical test-rig links. All numerical metrics reflect computational screening models and require physical bench/rig validation prior to production deployment.
 
