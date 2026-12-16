@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this simulation repository or case study, please cite it using the following metadata."
+title: "Servo-Actuator Challenge Mitigation: Sub-100 nm Micro-Nano Solid Lubrication & Minimal Hardware Adaptation"
+authors:
+  - family-names: Singh
+    given-names: Abhishek
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+version: 1.0.0
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/Abhishek1033ubuntu/servo-actuator-micronano-solid-lubrication-sim"
+abstract: "In-silico tribological and systems engineering case study evaluating sub-100 nm micro-nano solid lubrication (no thin liquid filming) with minimal bolt-on hardware adaptations and control dither to mitigate stick-slip hysteresis, pump ripple effects, and wet-film dust wicking in precision hydraulic servo-actuators without core valve redesign."
+keywords:
+  - hydraulic servo-actuator
+  - micro-nano solid lubrication
+  - hysteresis mitigation
+  - dust wicking
+  - systems engineering
+  - in-silico simulation
